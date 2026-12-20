@@ -1,0 +1,9 @@
+tensorflow==2.21.0
+keras==3.13.2
+keras-tuner
+scikit-learn==1.5.2
+scikeras==0.13.0
+sklearn-genetic-opt==0.18.0
+numpy
+pandas
+matplotlib
